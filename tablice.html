@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="wynik"></p>
+
+        <script>
+        const cars = ["Mercedes", "BMW"];
+        cars.push("Volvo");
+        cars.unshift("Dodge");
+        cars.pop();
+        document.getElementById("wynik").innerHTML = cars.join(", ");
+    </script>
+</body>
+</html>
